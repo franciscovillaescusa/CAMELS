@@ -6,6 +6,18 @@ Publications
 
    Explore all these papers interactively in the :ref:`atlas`: a map of the CAMELS literature organized by topic, with the citation and co-author networks, publication trends and a searchable table, where you can find related work and open research directions. It is updated twice a month from this list.
 
+#. | **Borrowed Models & Synthetic Pre-Training: Efficient Alternatives to Domain-Specific Foundation Models**
+   | Jianhao Wu, Vinicius Mikuni, Benjamin Nachman, Mariel Pettee
+   | `2611.36663 <https://arxiv.org/abs/2611.36663>`_
+
+#. | **Scaling and Cross-Simulation Generalization of Graph Neural Networks for Cosmic-Web Classification in CAMELS**
+   | Kalash Thakkar, Unnati Shah
+   | `2611.34332 <https://arxiv.org/abs/2611.34332>`_
+
+#. | **CosmoMap: Predicting Hot Gas Temperature and Density from Dark Matter with a Conditioned 3D U-Net**
+   | Aman Bhutani, Maggie Lieu
+   | `2611.31282 <https://arxiv.org/abs/2611.31282>`_
+
 #. | **Simulation-Based Priors and BAO Shifts from the Lyman-α Forest at the Field Level**
    | Divij Sharma, Roger de Belsunce, Mikhail M. Ivanov
    | `2611.17299 <https://arxiv.org/abs/2611.17299>`_
