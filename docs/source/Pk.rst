@@ -62,3 +62,43 @@ As an example, the all-scale power spectrum of gas from simulation 42 in redshif
    # Pk4 contains the power spectra hexadecapolef measurements in (Mpc/h)^3
 
 All scale spectra can be computed for additional samples upon request.
+
+CROCODILE
+---------
+
+Power spectra are also available for the CROCODILE suite (hydrodynamic, ``CROCODILE``) and its gravity-only counterpart (``CROCODILE_DM``), for the first-generation :math:`(25~h^{-1}{\rm Mpc})^3` boxes with :math:`256^3` particles (``L25n256``) and the second-generation :math:`(50~h^{-1}{\rm Mpc})^3` boxes with :math:`512^3` particles (``L50n512``):
+
+``Pk/CROCODILE/L50n512/SB26/SB26_12/Pk_g_z=0.00.txt``
+
++------------------+----------+-----+-----+------+
+| Suite            | Box      | CV  | 1P  | SB26 |
++==================+==========+=====+=====+======+
+| ``CROCODILE``    | L25n256  | 27  | 101 | 128  |
++------------------+----------+-----+-----+------+
+| ``CROCODILE``    | L50n512  | 27  | 101 | 256  |
++------------------+----------+-----+-----+------+
+| ``CROCODILE_DM`` | L25n256  | 27  | 21  | 128  |
++------------------+----------+-----+-----+------+
+| ``CROCODILE_DM`` | L50n512  | 27  | 21  | 256  |
++------------------+----------+-----+-----+------+
+
+The 1P sets contain one fiducial run plus four one-at-a-time variations of each of the 26 parameters (a few variations are missing): in ``L25n256`` the fiducial run is ``1P_0``, in ``L50n512`` it is ``1P_p1_0``. Two of the second-generation SB26 runs, ``SB26_71`` and ``SB26_235``, end at :math:`z=2`, so their folders only contain spectra for :math:`z \geq 2`.
+
+The first-generation CROCODILE CV runs are in folders ``CV_0`` … ``CV_26``. For the second-generation hydrodynamic runs the CV folders are named ``0`` … ``26``.
+
+The files have the same format as for the other suites (two columns: :math:`k` in :math:`h\,{\rm Mpc}^{-1}` and :math:`P(k)` in :math:`(h^{-1}{\rm Mpc})^3`), and the same ``type`` labels: ``m``, ``g``, ``c``, ``s`` and ``bh`` for the hydrodynamic runs, and ``m`` only for ``CROCODILE_DM``. The available redshifts are:
+
+- ``CROCODILE/L25n256``: all 91 snapshots, from :math:`z=14.91` to :math:`z=0`.
+- ``CROCODILE/L50n512``: 10 redshifts, :math:`z = 0, 0.5, 1, 2, 3, 5, 6.89, 9, 11.92, 14.91`.
+- ``CROCODILE_DM/L50n512``: 25 redshifts between :math:`z=14.91` and :math:`z=0`.
+
+For the second-generation hydrodynamic runs we also provide cross-power spectra between stars and total matter, and between black holes and total matter, at :math:`z = 0, 0.5, 1, 2, 3, 5`. They are named ``XPk_s_m_z=Z.ZZ.txt`` and ``XPk_bh_m_z=Z.ZZ.txt`` and have the same two-column format:
+
+.. code:: python
+
+   import numpy as np
+
+   f_XPk = 'CAMELS/Pk/CROCODILE/L50n512/CV/0/XPk_s_m_z=0.00.txt'
+   k, XPk = np.loadtxt(f_XPk, unpack=True)   # stars x total matter, (Mpc/h)^3
+
+The parameter values of each simulation are listed in the CROCODILE row of the parameters page (:doc:`parameters`).

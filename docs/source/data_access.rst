@@ -33,7 +33,7 @@ This table shows the availability of the different simulations:
 +------------------+---------------------+---------------------+
 | **Ramses**       |  Private            | Private (running)   |
 +------------------+---------------------+---------------------+
-| **CROCODILE**    |  Private            | Private (running)   |
+| **CROCODILE**    |  Public             | Public              |
 +------------------+---------------------+---------------------+
 | **Obsidian**     |  Private            |                     |
 +------------------+---------------------+---------------------+
