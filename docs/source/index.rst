@@ -152,6 +152,7 @@ Dozens of papers have been written using the CAMELS simulations, covering topics
    Bk
    pdf
    VIDE
+   Disperse
    Lya
    Xrays
    Profiles
