@@ -69,9 +69,9 @@ The available simulations are:
 
 - **CV**: 27 simulations, ``CV_0`` to ``CV_26``.
 - **1P**: 101 simulations, named ``1P_pX_Y``, where ``X`` is the index of the parameter that is varied and ``Y`` labels its value (``n`` denotes a negative step). Note the ``p`` before the parameter index, unlike the ``1P_1_n5`` style used in the example above.
-- **SB26**: 254 simulations, ``SB26_0`` to ``SB26_255``. ``SB26_71`` and ``SB26_235`` are not included.
+- **SB26**: 256 simulations, ``SB26_0`` to ``SB26_255``. ``SB26_71`` and ``SB26_235`` are still running, so for these two simulations only the six snapshots from 014 to 052 (:math:`z=6` to :math:`1.5`) are currently provided.
 
-For every simulation we provide 10 snapshots:
+For every simulation (except the two SB26 simulations noted above) we provide 10 snapshots:
 
 ======== ========
 Snapshot Redshift
