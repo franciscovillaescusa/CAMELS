@@ -93,7 +93,7 @@ L25n256    27    127   128
 L50n512    27    101   254
 ========== ===== ===== =====
 
-``SB26_71`` and ``SB26_235`` are missing from the L50n512 SB26 set, because these two simulations did not reach redshift 0. CROCODILE_DM skeletons are not provided.
+``SB26_71`` and ``SB26_235`` are missing from the L50n512 SB26 set, because these two simulations are still running and have not reached redshift 0 yet. CROCODILE_DM skeletons are not provided.
 
 The CROCODILE skeletons follow the method above with the following differences:
 
